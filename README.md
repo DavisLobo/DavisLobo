@@ -32,7 +32,7 @@ I stand out for my curiosity, organizational skills, and communication abilities
 - ML model with **98% accuracy** in the Classification Report
 
 
-### 🏦 Web App with SQL for Financial Institutions ⏳ *(in progress)*
+### 🏦 Web App with SQL for Financial Institutions ⏳
 > Bringing SQL-like functionality to a front-end interface—no commands required.
 - Filter, sort, and query customer data across multiple dimensions
 - Coverage: **products**, **credit score**, **payment behavior**, and **investor profile**
