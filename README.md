@@ -1,10 +1,8 @@
 ## 👋 About Me
 
-An Information Systems student with a theoretical foundation in programming languages,software development processes, algorithms and data structures, enterprise architecture, cloud computing, mathematics, and statistics. I have strong communication, problem-solving, and analytical thinking skills.
+An Information Systems student with foundation in programming languages,software development processes, algorithms and data structures, enterprise architecture, cloud computing, mathematics, and statistics. I have strong communication, problem-solving, and analytical thinking skills.
 
 I stand out for my curiosity, organizational skills, and communication abilities. I’m highly motivated by challenges and new ideas. I enjoy delving deeper into concepts and broadening my worldview :)
-
-📚 Current Studies: Probability and Statistics, Computer Architecture, Fundamentals of Cloud Computing, Web Application Development, Algorithms and Data Structures.
 <br>
 
 ## 🧰 Tech Stack
@@ -53,7 +51,6 @@ I stand out for my curiosity, organizational skills, and communication abilities
 ```
  Data Processing          →   Turning unstructured data into results
  Machine Learning & AI    →   Predictive models that actually work
- KPI Analysis             →   Metrics that drive real decisions
  Data Engineering         →   Clean pipelines, reliable fundamentals
  Software Development     →   Creating innovative solutions and products
  Servers & IoT            →   Playing, learning, breaking things (safely)
